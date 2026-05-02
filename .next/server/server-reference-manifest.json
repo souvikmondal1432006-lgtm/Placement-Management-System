@@ -1,0 +1,22 @@
+{
+  "node": {
+    "3c741ad6a42857ee93224c1f5392dd741730a960": {
+      "workers": {
+        "app/recruiter/applicants/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22E%3A%5C%5Cplacement%5C%5Csrc%5C%5Clib%5C%5Cactions.ts%22%2C%5B%22updateApplicationStatus%22%2C%22createJobAction%22%5D%5D%5D&encryptionKey=WyDNV2Rte97pthWfMLLhcAFEVxS9IWDJuFqmXdvtS5c%3D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/recruiter/applicants/page": "action-browser"
+      }
+    },
+    "6512624afead475d5a5311e04f80aee8daba1bfd": {
+      "workers": {
+        "app/recruiter/applicants/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22E%3A%5C%5Cplacement%5C%5Csrc%5C%5Clib%5C%5Cactions.ts%22%2C%5B%22updateApplicationStatus%22%2C%22createJobAction%22%5D%5D%5D&encryptionKey=WyDNV2Rte97pthWfMLLhcAFEVxS9IWDJuFqmXdvtS5c%3D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/recruiter/applicants/page": "action-browser"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "WyDNV2Rte97pthWfMLLhcAFEVxS9IWDJuFqmXdvtS5c="
+}
